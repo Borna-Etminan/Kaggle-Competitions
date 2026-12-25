@@ -20,6 +20,6 @@ you should trian many model and use a lot of more dataset and notebook in additi
   - 0.84472
   - 0.83872
   - 0.83872
-  - 0.93761
+  - 0.83761
 - old
 - [Play ground Competition](https://www.kaggle.com/competitions/playground-series-s6e12)
