@@ -14,7 +14,8 @@ you should trian many model and use a lot of more dataset and notebook in additi
 *Note: competitions is not done yet so I'll write codes after a week*
 - **Logs:**
 - new
-  - 0.84514 👑
+  - 0.84581 👑
+  - 0.84514
   - 0.84501
   - 0.84502
   - 0.83803
