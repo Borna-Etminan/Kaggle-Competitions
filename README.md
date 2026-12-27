@@ -15,6 +15,7 @@ you should trian many model and use a lot of more dataset and notebook in additi
 - **Logs:**
 - new
   - 0.84581 👑
+  - 0.84581
   - 0.84514
   - 0.84501
   - 0.84502
