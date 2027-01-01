@@ -11,7 +11,7 @@ The Titanic competition is a well-known challenge on Kaggle. Participants must t
 ### 🎭 Kaggle PlayGround Competition (Season6, Episode12)
 This Competition is for train a ML model to know about **Predicting employee attrition.**
 you should trian many model and use a lot of more dataset and notebook in addition to competition datas 
-*Note: competitions is not done yet so I'll write codes after a week*
+*Public LeaderBoard: 38/3524*
 - **Logs:**
 - new
   - 0.84635 👑
