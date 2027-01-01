@@ -34,3 +34,4 @@ you should trian many model and use a lot of more dataset and notebook in additi
   - 0.83761
 - old
 - [Play ground Competition](https://www.kaggle.com/competitions/playground-series-s6e12)
+- [Play ground Folder](https://github.com/Borna-Etminan/Kaggle-Competitions/tree/main/Predicting%20Employee%20Attrition)
